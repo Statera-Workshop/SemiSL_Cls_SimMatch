@@ -1,0 +1,17 @@
+{
+ "name": "semi_simmatch",
+ "group": "SEMISL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the supervised-only reference",
+ "metric": "test top-1 (36 classes)",
+ "value": 0.9106,
+ "chance": 0.8837,
+ "first10_loss": 1.54312,
+ "last10_loss": 0.23413,
+ "gpu_h": 0.07,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-21 16:58",
+ "notes": "SimMatch (Zheng et al. 2022): FixMatch + instance similarity to a labelled memory bank (EMA embeddings, temperature 0.1); the weak-view similarity, calibrated by the class pseudo-label (label unfolding), supervises the strong view (KL, weight 1). Workshop: no label aggregation step; 4000 steps; seed 777"
+}
